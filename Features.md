@@ -1,4 +1,4 @@
-## <img src="https://github.com/tynave/PriconneReTL-Installer/blob/master/PriconneReTLInstaller/Resources/Item_Jewel_Art.ico"> Features
+
 - Graphical user interface for easy operation.
 - Able to detect game path, installed version and latest available version.
 - Multiple operations depending on already installed version and user options, including install/reinstall/uninstall.
