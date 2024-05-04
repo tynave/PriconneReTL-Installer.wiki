@@ -18,3 +18,101 @@ Although the application has been thoroughly tested, bugs, errors or undesired o
 
 The author takes no responsibility for any eventual damage, data loss or any other negative effect cause by the above listed occurences or any misuse of the application.
 
+## Changelog
+
+### [1.5.0 - UI changes, config file handling changes, launcher settings interface](https://github.com/tynave/PriconneReTL-Installer/releases/tag/1.5.0)
+
+**Additions:**
+- Added a confirmation window when trying to uninstall or reinstall the translation patch, with a notification showing if ignored and config files will be removed or kept.
+- Added a new user setting to retain the launcher type selected.
+
+**Changes:**
+- UI Changes:
+  - Replaced the Humming font with the NunitoBold font that was used in the globar version of Priconne. Just to have it nice and neat and matching with the TL patch. :) And it scales much better with latin letters :D
+  - Rearranged the information area on top, showing game version also no beside game path.
+  - Removed "Remove Interops" checkbox (and functionality) as it is obsolete since the latest modloader version.
+  - Added a checklistbox when selecting the "Remove Config Files" option for selecting which config files to be removed individually.
+  - Changed "Set DMMGamePlayerFastlauncher shortcut" interface to "Launcher Settings".
+  - Launcher selector moved to the "Launcher Settings" interface. Selected launcher will be now saved as user setting and retained.
+  - Changed "Help" submenu in "Help / About" menu to "Github Wiki page", menu is now pointing to the [wiki](https://github.com/tynave/PriconneReTL-Installer/wiki) instead of the repo.
+  - Tooltips are now bubble tooltips (looking like speech bubbles)
+- Functional changes:
+  - Removed Bepinex.cfg from the list of config files. 
+  This file needed to be changed on the latest modloader release, and caused issues if the old version was being kept. 
+  Most users never modify this, so from now, this file will also be removed and replaced with the one in the TL patch.
+  If you are an advanced user and have modified something in it (eg. enabling console, changing log levels, etc.) you can add it to the list of ignored files to have it preserved.
+  - Removed the ability to delete the generated interops from appdata. Not needed anymore with the new modloader.
+  - When uninstalling or reinstalling the patch, config files to be removed can now be selected individually.
+  - When running an operation now, all checkboxes are disabled until the operation has finished.
+  - Exported user settings now also contain the laucher selected.
+
+
+### [1.4.0 - DMMGameFastLauncher launch mode change, Import / Export User Settings](https://github.com/tynave/PriconneReTL-Installer/releases/tag/1.4.0)
+
+**Important notice: Updating from version before 1.4.0!**
+Up till version 1.3.0 the application assembly / executable was not strong named / signed, which makes it unable to pertain saved user settings through different versions. This was an oversight when designing the application, but has been fixed in 1.4.0.
+**When updating from version 1.3.0 to any never version, please take note of your settings (list of ignored files and the state of the Launch Game checkbox) and re-set them in the new version. This is only needed once, any version of the application going forward from 1.4.0 will retain the user settings, meaning using any subsequent never version will carry over the settings.** 
+
+**Additions:**
+- New approach on DMMGamePlayerFastLauncher. Now uses the shortcut made by the DMMGamePlayerFastLauncher app to be compatible with bot 4.x and 5.x versions. Added new interface to set shortcut.
+- New interface to export and import installer user setting (Launch checkbox state, list of ignored files, shortcut to DMMGamePlayerFastLauncher)
+- Added PriconneTLFixup.cfg to the list of config files (Just for safety if by any mistake the confg file gets added to the translation patch)
+
+**Changes:**
+- UI Layout Changes:
+  - Changed "Edit Ignored Files" button to "Settings", moved the "Edit Ignored Files" option to a submenu of "Settings", along with the two new interfaces.
+  - Added "lit" effect to all active buttons when hovered.
+  - Added label to display installer version number.
+
+Again many thanks to @Kevga for the feedback / bug report about the DMMGameFastLauncher, and for the continous support in development / testing!
+
+### [1.3.0 - Add AutoUpdater Installer and Edit Ignored Files interfaces](https://github.com/tynave/PriconneReTL-Installer/releases/tag/1.3.0)
+
+**Additions:**
+- New interface to modify list of ignored files. Useful for users who would like to modify files that are part of the translation patch and want to keep them safe from updates or uninstallation.
+- New interface to install/update/uninstall [PriconneReTL-AutoUpdater](https://github.com/tynave/PriconneReTL-AutoUpdater) and [PriconneReTL-AutoUpdaterApp](https://github.com/tynave/PriconneReTL-AutoUpdaterApp)
+
+**Changes:**
+- UI Layout Changes
+Removed tooltips from menu buttons on the top of the main window, instead added a label showing the menu button functions when hovering above them.
+
+**Fixes:**
+- Implemented process check for the game.  
+The installer will now not allow any operation to be performed when the game is running.
+Thanks to @Kevga for pointing out this flaw! 
+
+### [1.2.0 - Add game launch capability, change install/update logic](https://github.com/tynave/PriconneReTL-Installer/releases/tag/1.2.0)
+
+### Additions:  
+- Added the capability to launch the game.  
+Can select the default DMM Game Player, or DMMGamePlayerFastLauncher, if available.
+
+**Changes:**
+- Modified Install / Update logic
+These are not default operations anymore when starting the updater, can be deselected as well, so the installer can also be used to only launch the game.
+- UI Layout Changes
+Modified layout of the UI to accomodate changes and additions:
+Removed operation description label, moved descriptions into tooltip, visible when hovering the ? bubble icon beside the opearation label.
+Added Launch Game checkbox and launcher selector combobox.  
+- Removed Newtonsoft.Json.xml from release. Only needed for development.
+
+**Fixes:**
+- Fixed local version validation regex.
+- Fixed a bug in form closing handling when a file removal process is in progress.
+
+**Known bugs:**
+- The installer currently does not check if the game is running while performing any operation.
+Please refrain from operating it while the game is running. Will be fixed in the next release.
+
+### [1.1.0 - Font fix, logic change](https://github.com/tynave/PriconneReTL-Installer/releases/tag/1.1.0)
+
+**Changes**
+- Dropped single-exe approach in favor of the embedded fonts. Custom font should now load without installing the font file.
+- Modified the logic of the Update and Reinstall operations.  
+File deletion now happens after the latest release has been donwloaded, to avoid loss of the currently installed files if an error happens during download.   
+Thanks to @Kevga for pointing this out!
+
+### [1.0.0 - Initial Release](https://github.com/tynave/PriconneReTL-Installer/releases/tag/1.0.0)
+
+Initial Release.
+
