@@ -83,7 +83,7 @@ Thanks to @Kevga for pointing out this flaw!
 
 ### [1.2.0 - Add game launch capability, change install/update logic](https://github.com/tynave/PriconneReTL-Installer/releases/tag/1.2.0)
 
-### Additions:  
+**Additions:**  
 - Added the capability to launch the game.  
 Can select the default DMM Game Player, or DMMGamePlayerFastLauncher, if available.
 
