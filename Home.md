@@ -22,6 +22,18 @@ All assets used in this application are properties of CyberAgent, Inc., Cygames,
 
 ## Changelog
 
+### [2.0.1 - Persistent "Show Logs" checkbox, more I/E settings](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.0.1)
+
+**Additions:**  
+- The state of the "Show Logs" checkbox is now stored in the user settings and is persistent.
+
+**Changes:**
+- Functional changes:
+  - Added the state of the "Show Logs" checkbox and the "Check for Installer Updates on Startup" to the exportable/importable settings.
+  - Improved the error reporting when GitHub API rate limit is hit. (Not likely to happen with normal use)
+- UI Changes:
+  - Updated the text of the Import/Export interface to reflect the newly added settings
+
 ### [2.0.0 - AutoUpdater, check for installer updates](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.0.0)
 
 **Additions:**  
