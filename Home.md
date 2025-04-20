@@ -22,6 +22,27 @@ All assets used in this application are properties of CyberAgent, Inc., Cygames,
 
 ## Changelog
 
+### [2.1.0 - Modloader info panel, new self-update form](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.1.0)
+
+**Additions:**  
+- New self-update form  
+The simple popup about a new installer version release has been replaced with a dedicated form to display the changelog and allow to download the latest release package.  
+Refer to the Wiki for more details.
+- Modloader version display  
+Added labels to display the modloader version included in the tl patch seperately. Also adds notifications on the modloader being outdated / modloader version not matching the game version.  
+Refer to the Wiki for more details.
+
+**Changes:**
+- UI Changes:
+  - Changed the way the game and patch information is displayed on both the manual Installer and the AutoUpdater.  
+Added modloader version labels. Added icon and notification texts to display modloader discrepancies.  
+  - Reordered Help / About menu items.
+- Functional changes:
+  - Added "Github Rate Limit Info" option to the Help / About menu. Refer to the Wiki for details.
+  - Changed the window drag logic to make it more responsive (was task based before, got rid of that)  
+  - Changed event handlers of several UI items (tooltips, main menu labels, etc...)
+  - Improved error handling when web-related tasks fail (eg. failiure getting patch and modloader versions)
+
 ### [2.0.1 - Persistent "Show Logs" checkbox, more I/E settings](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.0.1)
 
 **Additions:**  
