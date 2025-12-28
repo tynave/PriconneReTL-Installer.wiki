@@ -22,6 +22,27 @@ All assets used in this application are properties of CyberAgent, Inc., Cygames,
 
 ## Changelog
 
+### [2.3.0 - Github token support, logic change in checking if the game is running](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.3.0)
+
+**Additions:**  
+- Github token support  
+Added interface to set Github fine-grained Access token for increased API rate and in some cases better download speeds.   
+Refer to the [wiki page](https://github.com/tynave/PriconneReTL-Installer/wiki/7.-Settings-menu#github-api-settings) for details and to [Github help](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token) on how to create / manage tokens.
+
+**Changes:**  
+- On special request, change the logic of detecting how the game is running.  
+Average users should not see any difference here, the installer now checks if the game is running from the install directory set in the DMM config.
+
+### [2.2.0 - DMM Config file check](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.2.0)
+
+**Additions:**  
+- DMM config file setting
+Added a user setting to store the path of the DMMGamePlayer config file (dmmgame.cnf) which is used to determine the game path and version.
+The setting is populated with the default path (%APPDATA%\dmmgameplayer5\dmmgame.cnf) upon the first launch of this version of the installer.
+- Set DMM config file path
+The installer now checks the DMM Config file in the user setting, and if the file is not found, it prompts the user to search the file manually.
+The selected path will be used moving forward (unless the file is moved again.)
+
 ### [2.1.0 - Modloader info panel, new self-update form](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.1.0)
 
 **Additions:**  
