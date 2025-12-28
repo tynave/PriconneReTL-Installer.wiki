@@ -22,7 +22,7 @@ All assets used in this application are properties of CyberAgent, Inc., Cygames,
 
 ## Changelog
 
-### [2.3.0 - Github token support, logic change in checking if the game is running](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.3.0)
+### [2.3.0 - GitHub token support, logic change in checking if the game is running](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.3.0)
 
 **Additions:**  
 - GitHub token support  
