@@ -25,9 +25,9 @@ All assets used in this application are properties of CyberAgent, Inc., Cygames,
 ### [2.3.0 - Github token support, logic change in checking if the game is running](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.3.0)
 
 **Additions:**  
-- Github token support  
-Added interface to set Github fine-grained Access token for increased API rate and in some cases better download speeds.   
-Refer to the [wiki page](https://github.com/tynave/PriconneReTL-Installer/wiki/7.-Settings-menu#github-api-settings) for details and to [Github help](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token) on how to create / manage tokens.
+- GitHub token support  
+Added interface to set GitHub fine-grained Access token for increased API rate and in some cases better download speeds.   
+Refer to the [wiki page](https://github.com/tynave/PriconneReTL-Installer/wiki/7.-Settings-menu#github-api-settings) for details and to [GitHub help](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token) on how to create / manage tokens.
 
 **Changes:**  
 - On special request, change the logic of detecting how the game is running.  
