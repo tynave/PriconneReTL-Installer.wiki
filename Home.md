@@ -32,6 +32,7 @@ Refer to the [wiki page](https://github.com/tynave/PriconneReTL-Installer/wiki/7
 **Changes:**  
 - On special request, change the logic of detecting how the game is running.  
 Average users should not see any difference here, the installer now checks if the game is running from the install directory set in the DMM config.
+- Installer target platform is now x64 (64 bits OS)
 
 ### [2.2.0 - DMM Config file check](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.2.0)
 
