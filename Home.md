@@ -22,6 +22,25 @@ All assets used in this application are properties of CyberAgent, Inc., Cygames,
 
 ## Changelog
 
+### [2.4.0 - Selectable download assets](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.4.0)
+
+**Additions:**  
+- Selectable download assets  
+When installing/updating/reinstalling the TL patch, if there are normal and compressed texture assets available, a popup Will show, allowing to select which version you would like to install.
+
+<p align="center"><img src="https://github.com/tynave/PriconneReTL-Installer/blob/master/PriconneReTLInstaller/Resources/wiki/selectversion.png"></p>
+
+**Changes:**  
+- Fix Start button behavior in certain situations.
+
+### [2.3.1 - Fix TL patch asset detection](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.3.1)
+
+**Changes:**  
+- Change the way the installer detects the patch assets.  
+The installer didn't consider multiple archives in the TL patch release so far, but in the future the TL patch might contain more than one version to implement compressed textures.
+For now, this fix defaults to download the normal version of the patch if it detects multiple ones.
+A future update will make them selectable.
+
 ### [2.3.0 - GitHub token support, logic change in checking if the game is running](https://github.com/tynave/PriconneReTL-Installer/releases/tag/2.3.0)
 
 **Additions:**  
